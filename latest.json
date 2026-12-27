@@ -1,0 +1,253 @@
+{
+  "latest_period": "2026-11",
+  "latest_value": 11541,
+  "unit": "project units in 3 months",
+  "signal": "Rolling three-month total incl. non-residential units",
+  "base": "Declared units plus villas, including non-residential units, by DLD completion date",
+  "frequency": "monthly",
+  "trend": [
+    [
+      "2022-03",
+      14854
+    ],
+    [
+      "2022-04",
+      11328
+    ],
+    [
+      "2022-05",
+      8766
+    ],
+    [
+      "2022-06",
+      7515
+    ],
+    [
+      "2022-07",
+      7407
+    ],
+    [
+      "2022-08",
+      7678
+    ],
+    [
+      "2022-09",
+      7207
+    ],
+    [
+      "2022-10",
+      10164
+    ],
+    [
+      "2022-11",
+      9397
+    ],
+    [
+      "2022-12",
+      9228
+    ],
+    [
+      "2023-01",
+      8461
+    ],
+    [
+      "2023-02",
+      9739
+    ],
+    [
+      "2023-03",
+      10041
+    ],
+    [
+      "2023-04",
+      9515
+    ],
+    [
+      "2023-05",
+      7960
+    ],
+    [
+      "2023-06",
+      10137
+    ],
+    [
+      "2023-07",
+      8784
+    ],
+    [
+      "2023-08",
+      10393
+    ],
+    [
+      "2023-09",
+      6947
+    ],
+    [
+      "2023-10",
+      9315
+    ],
+    [
+      "2023-11",
+      8154
+    ],
+    [
+      "2023-12",
+      8003
+    ],
+    [
+      "2024-01",
+      8363
+    ],
+    [
+      "2024-02",
+      7173
+    ],
+    [
+      "2024-03",
+      7634
+    ],
+    [
+      "2024-04",
+      4926
+    ],
+    [
+      "2024-05",
+      4907
+    ],
+    [
+      "2024-06",
+      4147
+    ],
+    [
+      "2024-07",
+      4330
+    ],
+    [
+      "2024-08",
+      4759
+    ],
+    [
+      "2024-09",
+      5038
+    ],
+    [
+      "2024-10",
+      5568
+    ],
+    [
+      "2024-11",
+      5032
+    ],
+    [
+      "2024-12",
+      7165
+    ],
+    [
+      "2025-01",
+      6239
+    ],
+    [
+      "2025-02",
+      6610
+    ],
+    [
+      "2025-03",
+      4687
+    ],
+    [
+      "2025-04",
+      4678
+    ],
+    [
+      "2025-05",
+      4278
+    ],
+    [
+      "2025-06",
+      2753
+    ],
+    [
+      "2025-07",
+      3026
+    ],
+    [
+      "2025-08",
+      3006
+    ],
+    [
+      "2025-09",
+      6016
+    ],
+    [
+      "2025-10",
+      13497
+    ],
+    [
+      "2025-11",
+      16494
+    ],
+    [
+      "2025-12",
+      18455
+    ],
+    [
+      "2026-01",
+      11988
+    ],
+    [
+      "2026-02",
+      9998
+    ],
+    [
+      "2026-03",
+      6445
+    ],
+    [
+      "2026-04",
+      9763
+    ],
+    [
+      "2026-05",
+      10475
+    ],
+    [
+      "2026-06",
+      11525
+    ],
+    [
+      "2026-07",
+      12231
+    ],
+    [
+      "2026-08",
+      13278
+    ],
+    [
+      "2026-09",
+      15013
+    ],
+    [
+      "2026-10",
+      11803
+    ],
+    [
+      "2026-11",
+      11541
+    ]
+  ],
+  "id": "dubai-housing-supply-monitor",
+  "title": "Taza Housing Supply Monitor",
+  "edition": "1.0.0",
+  "summary": "Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.",
+  "limitations": "Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.",
+  "source_url": "https://github.com/taza-ae/dubai-housing-supply-monitor",
+  "credit": "Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md",
+  "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/data.csv",
+  "json": "https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/records.json",
+  "provider": "Dubai Land Department · Projects via Dubai Data",
+  "method": "Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.",
+  "summary_ar": "بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.",
+  "doi": null
+}

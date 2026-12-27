@@ -1,0 +1,33 @@
+{
+  "title": "Taza Housing Supply Monitor · 2026-11",
+  "description": "<p>Rolling three-month total incl. non-residential units · 11541 project units in 3 months · 2026-11</p><p>Declared units plus villas, including non-residential units, by DLD completion date</p><p><strong>Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.</strong></p><p>Over the twelve months ending 2026-11, the same register shows 45,292 project units (+49.0% year on year).</p><p>2022-03 to 2026-11 · register loaded 2026-12-01. Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.</p><p>Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.</p><p>57 rows, 1 supporting table, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-housing-supply-monitor\">Research and sources</a></p><p>بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Dubai Land Department · Projects via Dubai Data. MIT for code, Dubai Open Data Licence for derived tables. See <a href=\"https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Taza Research",
+    "Dubai Land Department",
+    "project completions",
+    "villas",
+    "housing supply",
+    "Dubai real estate"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

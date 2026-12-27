@@ -1,0 +1,199 @@
+<!doctype html><html lang="en"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taza Housing Supply Monitor · Taza</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff5f6;color:#10284c;font:17px/1.47 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}main{max-width:960px;padding:22px;margin:auto}article{background:white;border-radius:22px;overflow:hidden;box-shadow:0 10px 32px #10314c0d}img{width:100%;display:block}section{padding:26px}a{color:#046557;font-weight:600}h1{font-size:clamp(27px,4vw,40px);letter-spacing:-.035em;line-height:1.08;margin:0 0 12px}p{margin:6px 0 16px}form,.metrics,footer,nav{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}header,nav{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:15px;flex-wrap:wrap}header strong{font-size:20px}header a{text-decoration:none}label{flex:1 1 185px;font-weight:600;font-size:14px}input,select,button{border:1px solid #9bb3bf;border-radius:10px;display:block;padding:12px;font:inherit;color:inherit;background:white;width:100%;font-size:16px;margin:6px 0;min-height:46px}button{width:auto;background:#10284c;color:white;font-weight:600;cursor:pointer;margin:0}a:focus-visible,select:focus,input:focus,button:focus-visible{outline:3px solid #ec8255}.metric{flex:1 1 170px;background:#e0f5ee;color:#085f55;padding:16px;border-radius:13px;min-width:0;overflow-wrap:anywhere}.metric:first-child{color:white;background:#10284c}.metric b{font-size:clamp(24px,3.6vw,34px);display:block;line-height:1.18;margin-bottom:5px}.metrics{margin:20px 0}.metric span,.sources,footer{font-size:15px}#why{border-left:4px solid #ef7646;padding:4px 0 4px 14px;margin:18px 0}.rows{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px}td,th{padding:10px;border-bottom:1px solid #ccdadd;text-align:left}td:last-child,th:last-child{text-align:right}th{background:#f0f5f7}tr.selected{background:#e0f5ee}nav{justify-content:flex-start;margin:20px 0}.sources{padding-top:15px;border-top:1px solid #c4d9dc}.ar{font-size:18px;margin-top:15px;color:#006855}footer{margin:15px 0}strong i{font-style:normal;color:#bb431a}@media(max-width:600px){main{padding:10px}section{padding:16px}.metric{flex-basis:135px;padding:12px}label{flex-basis:131px}header{font-size:14px}td,th{padding:9px 6px}article{border-radius:14px}}
+summary{cursor:pointer;color:#006555;font-weight:600}details{border-top:1px solid #c5d2d9;padding:18px 0}details p{font-size:16px}section{min-width:0}form label{min-width:0;overflow-wrap:anywhere}b{font-variant-numeric:tabular-nums}body{background:#e9f0f0}header strong{font-size:26px;letter-spacing:-1px}header a:last-child{font-size:16px}.rows{max-height:530px}th{position:sticky;top:0}form input,form select{color:#12364a}</style></head><body><main><header><a href="https://taza.ae/"><strong>taza<i>.ae</i></strong></a><a href="https://taza-ae-dubai-indices.static.hf.space/">All five indices ↗</a></header><article><img src="cover.jpg" alt="Taza Housing Supply Monitor"><section><h1>How does Dubai’s project unit total change with the time window and project mix?</h1><p>Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.</p><form id="inputs" onsubmit="return false"></form><div aria-live="polite"><div id="results" class="metrics"></div><p id="why"></p></div><div class="rows"><table id="summary"></table></div><p style="font-size:14px;color:#415c6b">Shared links and downloads include all inputs, including any amounts you enter. Use example values when sharing publicly.</p><nav><button id="csv">Selection CSV</button><button id="json">Selection JSON</button><button id="reset">Reset</button><button id="share">Copy link</button></nav><input aria-label="Share URL" readonly id="url" style="display:none"><details><summary>How the index works · 2026-11</summary><p>Declared units plus villas, including non-residential units, by DLD completion date</p><p>Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.</p><p>Selection downloads use displayed precision. <a href="data.csv">Full table</a> · <a href="latest.json">Latest reading</a> · <a href="https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/METHOD.md">Sources and method</a></p></details><div class="sources">Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.<p class="ar" dir="rtl" lang="ar">بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.</p>Source · <a href="https://github.com/taza-ae/dubai-housing-supply-monitor">Taza · study and method</a> · Dubai Land Department · Projects via Dubai Data · 2022-03 to 2026-11 · register loaded 2026-12-01</div></section></article><footer><a href="https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor">Data explorer</a> <a href="https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0">Release</a> <a href="https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md">Reuse terms</a></footer></main>
+<script>
+const data=[{"month":"2022-03","monthly_projects":15,"monthly_units":5102,"projects":39,"project_units":14854,"villas":788,"housing_cue":14261,"narrow_cue":6283,"no_cancel":14854,"positive_projects":33,"units_per_project":380.872,"prior_3m_pct":null,"year_ago_pct":null,"units_12m":null},{"month":"2022-04","monthly_projects":4,"monthly_units":1154,"projects":29,"project_units":11328,"villas":530,"housing_cue":11328,"narrow_cue":4888,"no_cancel":11328,"positive_projects":23,"units_per_project":390.621,"prior_3m_pct":null,"year_ago_pct":null,"units_12m":null},{"month":"2022-05","monthly_projects":6,"monthly_units":2510,"projects":25,"project_units":8766,"villas":1213,"housing_cue":8766,"narrow_cue":5606,"no_cancel":8766,"positive_projects":20,"units_per_project":350.64,"prior_3m_pct":null,"year_ago_pct":null,"units_12m":null},{"month":"2022-06","monthly_projects":17,"monthly_units":3851,"projects":27,"project_units":7515,"villas":1211,"housing_cue":7198,"narrow_cue":4436,"no_cancel":7515,"positive_projects":24,"units_per_project":278.333,"prior_3m_pct":-49.408,"year_ago_pct":null,"units_12m":null},{"month":"2022-07","monthly_projects":4,"monthly_units":1046,"projects":27,"project_units":7407,"villas":1211,"housing_cue":7090,"narrow_cue":4527,"no_cancel":7407,"positive_projects":24,"units_per_project":274.333,"prior_3m_pct":-34.613,"year_ago_pct":null,"units_12m":null},{"month":"2022-08","monthly_projects":11,"monthly_units":2781,"projects":32,"project_units":7678,"villas":885,"housing_cue":7361,"narrow_cue":4590,"no_cancel":7678,"positive_projects":25,"units_per_project":239.938,"prior_3m_pct":-12.412,"year_ago_pct":null,"units_12m":null},{"month":"2022-09","monthly_projects":16,"monthly_units":3380,"projects":31,"project_units":7207,"villas":564,"housing_cue":7207,"narrow_cue":3909,"no_cancel":7207,"positive_projects":27,"units_per_project":232.484,"prior_3m_pct":-4.098,"year_ago_pct":null,"units_12m":null},{"month":"2022-10","monthly_projects":12,"monthly_units":4003,"projects":39,"project_units":10164,"villas":884,"housing_cue":10164,"narrow_cue":5245,"no_cancel":10164,"positive_projects":35,"units_per_project":260.615,"prior_3m_pct":37.222,"year_ago_pct":null,"units_12m":null},{"month":"2022-11","monthly_projects":9,"monthly_units":2014,"projects":37,"project_units":9397,"villas":383,"housing_cue":8344,"narrow_cue":3256,"no_cancel":9397,"positive_projects":37,"units_per_project":253.973,"prior_3m_pct":22.389,"year_ago_pct":null,"units_12m":null},{"month":"2022-12","monthly_projects":19,"monthly_units":3211,"projects":40,"project_units":9228,"villas":785,"housing_cue":7871,"narrow_cue":3914,"no_cancel":9228,"positive_projects":38,"units_per_project":230.7,"prior_3m_pct":28.042,"year_ago_pct":null,"units_12m":38804},{"month":"2023-01","monthly_projects":14,"monthly_units":3236,"projects":42,"project_units":8461,"villas":465,"housing_cue":7104,"narrow_cue":2924,"no_cancel":8461,"positive_projects":39,"units_per_project":201.452,"prior_3m_pct":-16.755,"year_ago_pct":null,"units_12m":37360},{"month":"2023-02","monthly_projects":7,"monthly_units":3292,"projects":40,"project_units":9739,"villas":1125,"housing_cue":9435,"narrow_cue":5468,"no_cancel":9739,"positive_projects":36,"units_per_project":243.475,"prior_3m_pct":3.639,"year_ago_pct":null,"units_12m":35580},{"month":"2023-03","monthly_projects":13,"monthly_units":3513,"projects":34,"project_units":10041,"villas":1124,"housing_cue":9995,"narrow_cue":5760,"no_cancel":10041,"positive_projects":31,"units_per_project":295.324,"prior_3m_pct":8.81,"year_ago_pct":-32.402,"units_12m":33991},{"month":"2023-04","monthly_projects":8,"monthly_units":2710,"projects":28,"project_units":9515,"villas":1134,"housing_cue":9236,"narrow_cue":4771,"no_cancel":9515,"positive_projects":26,"units_per_project":339.821,"prior_3m_pct":12.457,"year_ago_pct":-16.005,"units_12m":35547},{"month":"2023-05","monthly_projects":10,"monthly_units":1737,"projects":31,"project_units":7960,"villas":440,"housing_cue":7681,"narrow_cue":2468,"no_cancel":7960,"positive_projects":30,"units_per_project":256.774,"prior_3m_pct":-18.267,"year_ago_pct":-9.195,"units_12m":34774},{"month":"2023-06","monthly_projects":24,"monthly_units":5690,"projects":42,"project_units":10137,"villas":1097,"housing_cue":9904,"narrow_cue":2429,"no_cancel":10137,"positive_projects":42,"units_per_project":241.357,"prior_3m_pct":0.956,"year_ago_pct":34.89,"units_12m":36613},{"month":"2023-07","monthly_projects":9,"monthly_units":1357,"projects":43,"project_units":8784,"villas":1178,"housing_cue":8784,"narrow_cue":2466,"no_cancel":8784,"positive_projects":43,"units_per_project":204.279,"prior_3m_pct":-7.683,"year_ago_pct":18.591,"units_12m":36924},{"month":"2023-08","monthly_projects":7,"monthly_units":3346,"projects":40,"project_units":10393,"villas":1178,"housing_cue":10027,"narrow_cue":2504,"no_cancel":10393,"positive_projects":40,"units_per_project":259.825,"prior_3m_pct":30.565,"year_ago_pct":35.361,"units_12m":37489},{"month":"2023-09","monthly_projects":8,"monthly_units":2244,"projects":24,"project_units":6947,"villas":297,"housing_cue":6581,"narrow_cue":1516,"no_cancel":6947,"positive_projects":24,"units_per_project":289.458,"prior_3m_pct":-31.469,"year_ago_pct":-3.608,"units_12m":36353},{"month":"2023-10","monthly_projects":13,"monthly_units":3725,"projects":28,"project_units":9315,"villas":632,"housing_cue":8589,"narrow_cue":2120,"no_cancel":9315,"positive_projects":28,"units_per_project":332.679,"prior_3m_pct":6.045,"year_ago_pct":-8.353,"units_12m":36075},{"month":"2023-11","monthly_projects":6,"monthly_units":2185,"projects":27,"project_units":8154,"villas":1912,"housing_cue":7794,"narrow_cue":3805,"no_cancel":8154,"positive_projects":27,"units_per_project":302.0,"prior_3m_pct":-21.543,"year_ago_pct":-13.228,"units_12m":36246},{"month":"2023-12","monthly_projects":12,"monthly_units":2093,"projects":31,"project_units":8003,"villas":1706,"housing_cue":7184,"narrow_cue":3642,"no_cancel":8003,"positive_projects":30,"units_per_project":258.161,"prior_3m_pct":15.201,"year_ago_pct":-13.275,"units_12m":35128},{"month":"2024-01","monthly_projects":24,"monthly_units":4085,"projects":42,"project_units":8363,"villas":1962,"housing_cue":7904,"narrow_cue":4505,"no_cancel":8363,"positive_projects":38,"units_per_project":199.119,"prior_3m_pct":-10.22,"year_ago_pct":-1.158,"units_12m":35977},{"month":"2024-02","monthly_projects":7,"monthly_units":995,"projects":43,"project_units":7173,"villas":682,"housing_cue":6386,"narrow_cue":2510,"no_cancel":7173,"positive_projects":37,"units_per_project":166.814,"prior_3m_pct":-12.031,"year_ago_pct":-26.348,"units_12m":33680},{"month":"2024-03","monthly_projects":10,"monthly_units":2554,"projects":41,"project_units":7634,"villas":739,"housing_cue":7143,"narrow_cue":1999,"no_cancel":7634,"positive_projects":36,"units_per_project":186.195,"prior_3m_pct":-4.611,"year_ago_pct":-23.972,"units_12m":32721},{"month":"2024-04","monthly_projects":5,"monthly_units":1377,"projects":22,"project_units":4926,"villas":57,"housing_cue":3910,"narrow_cue":564,"no_cancel":4926,"positive_projects":20,"units_per_project":223.909,"prior_3m_pct":-41.098,"year_ago_pct":-48.229,"units_12m":31388},{"month":"2024-05","monthly_projects":5,"monthly_units":976,"projects":20,"project_units":4907,"villas":57,"housing_cue":4219,"narrow_cue":506,"no_cancel":4907,"positive_projects":19,"units_per_project":245.35,"prior_3m_pct":-31.591,"year_ago_pct":-38.354,"units_12m":30627},{"month":"2024-06","monthly_projects":14,"monthly_units":1794,"projects":24,"project_units":4147,"villas":0,"housing_cue":3128,"narrow_cue":1291,"no_cancel":4147,"positive_projects":17,"units_per_project":172.792,"prior_3m_pct":-45.677,"year_ago_pct":-59.09,"units_12m":26731},{"month":"2024-07","monthly_projects":6,"monthly_units":1560,"projects":25,"project_units":4330,"villas":226,"housing_cue":3836,"narrow_cue":1326,"no_cancel":4330,"positive_projects":18,"units_per_project":173.2,"prior_3m_pct":-12.099,"year_ago_pct":-50.706,"units_12m":26934},{"month":"2024-08","monthly_projects":6,"monthly_units":1405,"projects":26,"project_units":4759,"villas":442,"housing_cue":4265,"narrow_cue":1410,"no_cancel":4759,"positive_projects":20,"units_per_project":183.038,"prior_3m_pct":-3.016,"year_ago_pct":-54.21,"units_12m":24993},{"month":"2024-09","monthly_projects":10,"monthly_units":2073,"projects":22,"project_units":5038,"villas":442,"housing_cue":4659,"narrow_cue":1684,"no_cancel":5038,"positive_projects":20,"units_per_project":229.0,"prior_3m_pct":21.485,"year_ago_pct":-27.479,"units_12m":24822},{"month":"2024-10","monthly_projects":9,"monthly_units":2090,"projects":25,"project_units":5568,"villas":250,"housing_cue":3970,"narrow_cue":1606,"no_cancel":5568,"positive_projects":22,"units_per_project":222.72,"prior_3m_pct":28.591,"year_ago_pct":-40.225,"units_12m":23187},{"month":"2024-11","monthly_projects":6,"monthly_units":869,"projects":25,"project_units":5032,"villas":366,"housing_cue":3434,"narrow_cue":1823,"no_cancel":5032,"positive_projects":21,"units_per_project":201.28,"prior_3m_pct":5.736,"year_ago_pct":-38.288,"units_12m":21871},{"month":"2024-12","monthly_projects":19,"monthly_units":4206,"projects":34,"project_units":7165,"villas":1708,"housing_cue":5296,"narrow_cue":3492,"no_cancel":7165,"positive_projects":29,"units_per_project":210.735,"prior_3m_pct":42.219,"year_ago_pct":-10.471,"units_12m":23984},{"month":"2025-01","monthly_projects":9,"monthly_units":1164,"projects":34,"project_units":6239,"villas":1834,"housing_cue":5331,"narrow_cue":3822,"no_cancel":5759,"positive_projects":29,"units_per_project":183.5,"prior_3m_pct":12.051,"year_ago_pct":-25.398,"units_12m":21063},{"month":"2025-02","monthly_projects":10,"monthly_units":1240,"projects":38,"project_units":6610,"villas":1746,"housing_cue":5702,"narrow_cue":4309,"no_cancel":6130,"positive_projects":33,"units_per_project":173.947,"prior_3m_pct":31.359,"year_ago_pct":-7.849,"units_12m":21308},{"month":"2025-03","monthly_projects":11,"monthly_units":2283,"projects":30,"project_units":4687,"villas":734,"housing_cue":4231,"narrow_cue":2553,"no_cancel":4207,"positive_projects":28,"units_per_project":156.233,"prior_3m_pct":-34.585,"year_ago_pct":-38.604,"units_12m":21037},{"month":"2025-04","monthly_projects":5,"monthly_units":1155,"projects":26,"project_units":4678,"villas":877,"housing_cue":3905,"narrow_cue":2252,"no_cancel":4678,"positive_projects":25,"units_per_project":179.923,"prior_3m_pct":-25.02,"year_ago_pct":-5.035,"units_12m":20815},{"month":"2025-05","monthly_projects":6,"monthly_units":840,"projects":22,"project_units":4278,"villas":647,"housing_cue":3505,"narrow_cue":1761,"no_cancel":4278,"positive_projects":22,"units_per_project":194.455,"prior_3m_pct":-35.28,"year_ago_pct":-12.818,"units_12m":20679},{"month":"2025-06","monthly_projects":3,"monthly_units":758,"projects":14,"project_units":2753,"villas":491,"housing_cue":2178,"narrow_cue":1337,"no_cancel":2753,"positive_projects":14,"units_per_project":196.643,"prior_3m_pct":-41.263,"year_ago_pct":-33.615,"units_12m":19643},{"month":"2025-07","monthly_projects":8,"monthly_units":1428,"projects":17,"project_units":3026,"villas":188,"housing_cue":2911,"narrow_cue":1198,"no_cancel":3026,"positive_projects":16,"units_per_project":178.0,"prior_3m_pct":-35.314,"year_ago_pct":-30.115,"units_12m":19511},{"month":"2025-08","monthly_projects":3,"monthly_units":820,"projects":14,"project_units":3006,"villas":674,"housing_cue":2891,"narrow_cue":1475,"no_cancel":3006,"positive_projects":13,"units_per_project":214.714,"prior_3m_pct":-29.734,"year_ago_pct":-36.835,"units_12m":18926},{"month":"2025-09","monthly_projects":23,"monthly_units":3768,"projects":34,"project_units":6016,"villas":765,"housing_cue":5738,"narrow_cue":1986,"no_cancel":6016,"positive_projects":29,"units_per_project":176.941,"prior_3m_pct":118.525,"year_ago_pct":19.412,"units_12m":20621},{"month":"2025-10","monthly_projects":26,"monthly_units":8909,"projects":52,"project_units":13497,"villas":2227,"housing_cue":10901,"narrow_cue":7564,"no_cancel":13497,"positive_projects":46,"units_per_project":259.558,"prior_3m_pct":346.034,"year_ago_pct":142.403,"units_12m":27440},{"month":"2025-11","monthly_projects":13,"monthly_units":3817,"projects":62,"project_units":16494,"villas":1727,"housing_cue":13749,"narrow_cue":8249,"no_cancel":16494,"positive_projects":55,"units_per_project":266.032,"prior_3m_pct":448.703,"year_ago_pct":227.782,"units_12m":30388},{"month":"2025-12","monthly_projects":21,"monthly_units":5729,"projects":60,"project_units":18455,"villas":2498,"housing_cue":14794,"narrow_cue":8953,"no_cancel":18455,"positive_projects":56,"units_per_project":307.583,"prior_3m_pct":206.765,"year_ago_pct":157.572,"units_12m":31911},{"month":"2026-01","monthly_projects":12,"monthly_units":2442,"projects":46,"project_units":11988,"villas":1180,"housing_cue":10576,"narrow_cue":4558,"no_cancel":11988,"positive_projects":44,"units_per_project":260.609,"prior_3m_pct":-11.18,"year_ago_pct":92.146,"units_12m":33189},{"month":"2026-02","monthly_projects":14,"monthly_units":1827,"projects":47,"project_units":9998,"villas":1192,"housing_cue":8311,"narrow_cue":3702,"no_cancel":9998,"positive_projects":45,"units_per_project":212.723,"prior_3m_pct":-39.384,"year_ago_pct":51.256,"units_12m":33776},{"month":"2026-03","monthly_projects":12,"monthly_units":2176,"projects":38,"project_units":6445,"villas":586,"housing_cue":5428,"narrow_cue":2855,"no_cancel":6445,"positive_projects":37,"units_per_project":169.605,"prior_3m_pct":-65.077,"year_ago_pct":37.508,"units_12m":33669},{"month":"2026-04","monthly_projects":30,"monthly_units":5760,"projects":56,"project_units":9763,"villas":1482,"housing_cue":7795,"narrow_cue":3570,"no_cancel":9763,"positive_projects":47,"units_per_project":174.339,"prior_3m_pct":-18.56,"year_ago_pct":108.7,"units_12m":38274},{"month":"2026-05","monthly_projects":10,"monthly_units":2539,"projects":52,"project_units":10475,"villas":1470,"housing_cue":8002,"narrow_cue":4256,"no_cancel":9821,"positive_projects":43,"units_per_project":201.442,"prior_3m_pct":4.771,"year_ago_pct":144.857,"units_12m":39973},{"month":"2026-06","monthly_projects":18,"monthly_units":3226,"projects":58,"project_units":11525,"villas":1064,"housing_cue":9109,"narrow_cue":3976,"no_cancel":10871,"positive_projects":46,"units_per_project":198.707,"prior_3m_pct":78.821,"year_ago_pct":318.634,"units_12m":42441},{"month":"2026-07","monthly_projects":19,"monthly_units":6466,"projects":47,"project_units":12231,"villas":2101,"housing_cue":8725,"narrow_cue":5181,"no_cancel":10432,"positive_projects":43,"units_per_project":260.234,"prior_3m_pct":25.279,"year_ago_pct":304.197,"units_12m":47479},{"month":"2026-08","monthly_projects":16,"monthly_units":3586,"projects":53,"project_units":13278,"villas":2412,"housing_cue":9205,"narrow_cue":4983,"no_cancel":12133,"positive_projects":49,"units_per_project":250.528,"prior_3m_pct":26.759,"year_ago_pct":341.717,"units_12m":50245},{"month":"2026-09","monthly_projects":21,"monthly_units":4961,"projects":56,"project_units":15013,"villas":2864,"housing_cue":11084,"narrow_cue":7736,"no_cancel":13697,"positive_projects":55,"units_per_project":268.089,"prior_3m_pct":30.265,"year_ago_pct":149.551,"units_12m":51438},{"month":"2026-10","monthly_projects":14,"monthly_units":3256,"projects":51,"project_units":11803,"villas":1641,"housing_cue":8866,"narrow_cue":5694,"no_cancel":11632,"positive_projects":50,"units_per_project":231.431,"prior_3m_pct":-3.499,"year_ago_pct":-12.551,"units_12m":45785},{"month":"2026-11","monthly_projects":17,"monthly_units":3324,"projects":52,"project_units":11541,"villas":1542,"housing_cue":8927,"narrow_cue":6021,"no_cancel":11132,"positive_projects":51,"units_per_project":221.942,"prior_3m_pct":-13.082,"year_ago_pct":-30.029,"units_12m":45292}], configs=[
+  [
+    "end",
+    "Window ending",
+    [
+      "2026-11",
+      "2026-10",
+      "2026-09",
+      "2026-08",
+      "2026-07",
+      "2026-06",
+      "2026-05",
+      "2026-04",
+      "2026-03",
+      "2026-02",
+      "2026-01",
+      "2025-12",
+      "2025-11",
+      "2025-10",
+      "2025-09",
+      "2025-08",
+      "2025-07",
+      "2025-06",
+      "2025-05",
+      "2025-04",
+      "2025-03",
+      "2025-02",
+      "2025-01",
+      "2024-12",
+      "2024-11",
+      "2024-10",
+      "2024-09",
+      "2024-08",
+      "2024-07",
+      "2024-06",
+      "2024-05",
+      "2024-04",
+      "2024-03",
+      "2024-02",
+      "2024-01",
+      "2023-12"
+    ],
+    "2026-11"
+  ],
+  [
+    "span",
+    "Window length",
+    [
+      [
+        "3",
+        "3 months"
+      ],
+      [
+        "6",
+        "6 months"
+      ],
+      [
+        "12",
+        "12 months"
+      ]
+    ],
+    "3"
+  ],
+  [
+    "measure",
+    "Count",
+    [
+      [
+        "project_units",
+        "All project units"
+      ],
+      [
+        "housing_cue",
+        "Housing cue"
+      ],
+      [
+        "narrow_cue",
+        "Housing cue only"
+      ],
+      [
+        "villas",
+        "Villa field"
+      ],
+      [
+        "no_cancel",
+        "No cancellation date"
+      ]
+    ],
+    "project_units"
+  ],
+  [
+    "base",
+    "Compare against",
+    [
+      [
+        "year",
+        "One year ago"
+      ],
+      [
+        "previous",
+        "Previous window"
+      ]
+    ],
+    "year"
+  ]
+], $=s=>document.getElementById(s), params=new URLSearchParams(location.hash ? location.hash.slice(1) : location.search), controls={}, f=(x,d=2)=>Number(x).toLocaleString("en-US",{maximumFractionDigits:d}), pct=x=>f(x)+'%',month=m=>new Date(Date.UTC(2020,+m-1,1)).toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'}), str=v=>String(v), el=(t,x)=>{let e=document.createElement(t);e.textContent=x;return e}
+function reset(clear=false){
+ $('inputs').replaceChildren()
+ for(let [id,label,choices,def] of configs){
+  const l=el('label',label), c=controls[id]=document.createElement(Array.isArray(choices)?'select':'input')
+  if(Array.isArray(choices)){for(const v of choices)c.append(new Option(...(Array.isArray(v)?[v[1],v[0]]:[v,v])))}
+  else Object.assign(c,{type:'number',...choices})
+  c.name=id;c.value=def
+  if(!clear&&params.has(id)){c.value=params.get(id);if(c.value===''||!c.checkValidity())c.value=def}
+  c.onchange=()=>{if(!c.checkValidity()||c.value==='')c.value=def;update()}
+  if(c.type==='number')c.oninput=()=>{if(c.value!==''&&c.checkValidity())update()}
+  l.append(c);$('inputs').append(l)
+ }
+ update()
+}
+let current=[],shareURL=''
+function view(metrics,note,header,rows,chosen=''){
+ $('results').replaceChildren();$('why').textContent=note
+ for(let [caption,value] of metrics){let card=document.createElement('div');card.className='metric';card.append(el('b',value),el('span',caption));$('results').append(card)}
+ current=[header,...rows]
+ $('summary').replaceChildren(...current.map((r,i)=>{let row=document.createElement('tr');for(const v of r)row.append(el(i?'td':'th',v));if(i&&str(r[0])===str(chosen))row.className='selected';return row}))
+}
+function update(){
+ const v=Object.fromEntries(Object.entries(controls).map(([id,c])=>[id,c.value]))
+ shareURL='https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html#'+new URLSearchParams(v)
+ $('url').style.display='none'
+ const i = data.findIndex(row => row.month === v.end)
+const n = Number(v.span)
+const labels = Object.fromEntries(configs.find(c => c[0] === 'measure')[2])
+const notes = {
+  project_units: 'All projects marked FINISHED contribute declared units plus villas, including non-residential units.',
+  housing_cue: 'Include a whole project if it declares villas or its description contains a housing term. Commercial units may remain.',
+  narrow_cue: 'Apply the housing test and drop whole projects mentioning uses such as shops, hotels or offices. This also drops homes in mixed projects.',
+  villas: 'Count the declared villa field only. Villas already contribute to the all-project figure.',
+  no_cancel: 'Drop all finished projects with a cancellation date on file. The register does not explain the sequence of status changes.'
+}
+function compare(span, field) {
+  const prev = i - (v.base === 'year' ? 12 : span)
+  function total(at) {
+    let sum = 0
+    for (let j = 0; j < span; j += 3) sum += data[at-j][field]
+    return sum
+  }
+  const units = total(i), before = total(prev), delta = units - before
+  return [span + 'm · ' + labels[field], f(units,0), f(before,0), f(delta,0),
+          before ? pct(100 * delta / before) : 'n/a']
+}
+const chosen = compare(n, v.measure)
+const prev = i - (v.base === 'year' ? 12 : n)
+const range = at => {
+  const end = data[at].month, [y,m] = end.split('-').map(Number)
+  return new Date(Date.UTC(y,m-n,1)).toISOString().slice(0,7) + ' – ' + end
+}
+const table = [n,...[3,6,12].filter(t => t !== n)].flatMap(t =>
+    [v.measure,...Object.keys(labels).filter(k => k !== v.measure)].map(k => compare(t,k)))
+view([[labels[v.measure] + ' · ' + n + ' months',chosen[1]],
+      [v.base === 'year' ? 'One year ago' : 'Previous '+n+' months',chosen[2]],['Change',chosen[4]]],
+     range(i) + ' versus ' + range(prev) + '. ' + notes[v.measure] +
+     ' Each row ends in ' + v.end + ' and compares with ' +
+     (v.base === 'year' ? 'the same months a year earlier.' : 'the immediately preceding window of equal length.') +
+     ' Rows overlap. Do not add them. A zero baseline gives no percentage change.',
+     ['Window · measure','Units','Comparison','Difference','Change'],table,chosen[0])
+}
+function selectedReport() {
+ const [header,...entries]=current, context=$('why').textContent
+ const rows=entries.map(row=>row.map(value=>{
+  const text=String(value)
+  if(/^-?\d{1,3}(,\d{3})+(\.\d+)?$/.test(text))return text.replaceAll(',','')
+  return text
+ }))
+ return {study:'dubai-housing-supply-monitor',edition:'v1.0.0',credit:'Taza · https://taza.ae/',doi:'https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0',selection:shareURL,context,columns:header,rows}
+}
+function saveResult(name,text,type) {
+ const link=el('a',name)
+ link.download='dubai-housing-supply-monitor-selection.'+name
+ link.href=URL.createObjectURL(new Blob([text],{type:type+';charset=utf-8'}))
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(link.href),1500)
+}
+$('csv').onclick=()=>{
+ const {columns,rows,...info}=selectedReport()
+ const quote=x=>'"'+String(x).replaceAll('"','""')+'"'
+ const data=[[...columns,...Object.keys(info)],...rows.map(r=>[...r,...Object.values(info)])]
+ saveResult('csv',data.map(r=>r.map(quote).join(',')).join('\r\n')+'\r\n','text/csv')
+}
+$('json').onclick=()=>saveResult('json',JSON.stringify(selectedReport(),null,2)+'\n','application/json')
+$('share').onclick=async()=>{try{await navigator.clipboard.writeText(shareURL);$('share').textContent='Copied';setTimeout(()=>$('share').textContent='Copy link',1800)}catch{$('url').style.display='block';$('url').value=shareURL;$('url').select()}}
+$('reset').onclick=()=>reset(true);reset()
+</script></body></html>

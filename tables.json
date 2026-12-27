@@ -1,0 +1,38 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 57,
+    "fields": [
+      "month",
+      "monthly_projects",
+      "monthly_units",
+      "projects",
+      "project_units",
+      "villas",
+      "housing_cue",
+      "narrow_cue",
+      "no_cancel",
+      "positive_projects",
+      "units_per_project",
+      "prior_3m_pct",
+      "year_ago_pct",
+      "units_12m"
+    ]
+  },
+  {
+    "name": "windows",
+    "path": "windows.csv",
+    "rows": 15,
+    "fields": [
+      "end_month",
+      "months",
+      "measure",
+      "units",
+      "year_ago",
+      "year_ago_pct",
+      "previous",
+      "previous_pct"
+    ]
+  }
+]

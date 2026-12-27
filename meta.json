@@ -1,0 +1,284 @@
+{
+  "key": "supply",
+  "title": "Taza Housing Supply Monitor",
+  "period": "2022-03 to 2026-11 · register loaded 2026-12-01",
+  "summary": "Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.",
+  "context": "Over the twelve months ending 2026-11, the same register shows 45,292 project units (+49.0% year on year).",
+  "limitations": "Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.",
+  "method": "Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.",
+  "provider": "Dubai Land Department · Projects via Dubai Data",
+  "summary_ar": "بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.",
+  "license": "Dubai Open Data Licence",
+  "terms": "The tables adapt the [Dubai Land Department](https://dubailand.gov.ae/en/open-data/real-estate-data/) [Real Estate Projects register, dataset 467654 on Dubai Data](https://data.dubai/en/l/467654), under the Dubai Open Data Licence. Credit Dubai Land Department as source and Taza for the monthly aggregation and description filters. Retain the source, register edition and licence when adapting the data. The release contains city totals only.",
+  "question": "How does Dubai’s project unit total change with the time window and project mix?",
+  "category": "Housing supply",
+  "hero": [
+    "Housing Supply Monitor",
+    "Project units incl. non-residential",
+    "11,541",
+    "−30.0%",
+    "3-month total",
+    "Year on year",
+    "DLD · Completion dates, no handover data",
+    "Dubai Land Department · 2026-11"
+  ],
+  "dictionary": {
+    "month": "Last calendar month in the window, YYYY-MM",
+    "monthly_projects": "Projects marked FINISHED with completion date in this month alone",
+    "monthly_units": "Declared units plus villas in this month alone, including non-residential",
+    "projects": "Finished projects over three months, including zero counts",
+    "project_units": "Declared units plus villas over three months, including non-residential",
+    "villas": "Villa field alone over three months, included in project_units",
+    "housing_cue": "Three-month units plus villas in projects with a housing cue",
+    "narrow_cue": "Three-month housing cue total excluding projects with a second use cue",
+    "no_cancel": "Three-month units plus villas excluding projects with a cancellation date",
+    "positive_projects": "Three-month projects declaring at least one unit or villa",
+    "units_per_project": "Three-month project units divided by all finished projects",
+    "prior_3m_pct": "Percentage change from the preceding disjoint three months",
+    "year_ago_pct": "Percentage change from the same three months one year earlier",
+    "units_12m": "Project units in the twelve months ending this month"
+  },
+  "keywords": [
+    "Dubai Land Department",
+    "project completions",
+    "villas",
+    "housing supply",
+    "Dubai real estate"
+  ],
+  "latest_period": "2026-11",
+  "latest_value": 11541,
+  "unit": "project units in 3 months",
+  "base": "Declared units plus villas, including non-residential units, by DLD completion date",
+  "frequency": "monthly",
+  "signal": "Rolling three-month total incl. non-residential units",
+  "trend": [
+    [
+      "2022-03",
+      14854
+    ],
+    [
+      "2022-04",
+      11328
+    ],
+    [
+      "2022-05",
+      8766
+    ],
+    [
+      "2022-06",
+      7515
+    ],
+    [
+      "2022-07",
+      7407
+    ],
+    [
+      "2022-08",
+      7678
+    ],
+    [
+      "2022-09",
+      7207
+    ],
+    [
+      "2022-10",
+      10164
+    ],
+    [
+      "2022-11",
+      9397
+    ],
+    [
+      "2022-12",
+      9228
+    ],
+    [
+      "2023-01",
+      8461
+    ],
+    [
+      "2023-02",
+      9739
+    ],
+    [
+      "2023-03",
+      10041
+    ],
+    [
+      "2023-04",
+      9515
+    ],
+    [
+      "2023-05",
+      7960
+    ],
+    [
+      "2023-06",
+      10137
+    ],
+    [
+      "2023-07",
+      8784
+    ],
+    [
+      "2023-08",
+      10393
+    ],
+    [
+      "2023-09",
+      6947
+    ],
+    [
+      "2023-10",
+      9315
+    ],
+    [
+      "2023-11",
+      8154
+    ],
+    [
+      "2023-12",
+      8003
+    ],
+    [
+      "2024-01",
+      8363
+    ],
+    [
+      "2024-02",
+      7173
+    ],
+    [
+      "2024-03",
+      7634
+    ],
+    [
+      "2024-04",
+      4926
+    ],
+    [
+      "2024-05",
+      4907
+    ],
+    [
+      "2024-06",
+      4147
+    ],
+    [
+      "2024-07",
+      4330
+    ],
+    [
+      "2024-08",
+      4759
+    ],
+    [
+      "2024-09",
+      5038
+    ],
+    [
+      "2024-10",
+      5568
+    ],
+    [
+      "2024-11",
+      5032
+    ],
+    [
+      "2024-12",
+      7165
+    ],
+    [
+      "2025-01",
+      6239
+    ],
+    [
+      "2025-02",
+      6610
+    ],
+    [
+      "2025-03",
+      4687
+    ],
+    [
+      "2025-04",
+      4678
+    ],
+    [
+      "2025-05",
+      4278
+    ],
+    [
+      "2025-06",
+      2753
+    ],
+    [
+      "2025-07",
+      3026
+    ],
+    [
+      "2025-08",
+      3006
+    ],
+    [
+      "2025-09",
+      6016
+    ],
+    [
+      "2025-10",
+      13497
+    ],
+    [
+      "2025-11",
+      16494
+    ],
+    [
+      "2025-12",
+      18455
+    ],
+    [
+      "2026-01",
+      11988
+    ],
+    [
+      "2026-02",
+      9998
+    ],
+    [
+      "2026-03",
+      6445
+    ],
+    [
+      "2026-04",
+      9763
+    ],
+    [
+      "2026-05",
+      10475
+    ],
+    [
+      "2026-06",
+      11525
+    ],
+    [
+      "2026-07",
+      12231
+    ],
+    [
+      "2026-08",
+      13278
+    ],
+    [
+      "2026-09",
+      15013
+    ],
+    [
+      "2026-10",
+      11803
+    ],
+    [
+      "2026-11",
+      11541
+    ]
+  ]
+}

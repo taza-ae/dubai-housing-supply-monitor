@@ -1,0 +1,24 @@
+# Taza Housing Supply Monitor
+
+> Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.
+
+2022-03 to 2026-11 · register loaded 2026-12-01
+
+Over the twelve months ending 2026-11, the same register shows 45,292 project units (+49.0% year on year).
+
+Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.
+
+Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.
+
+بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.
+
+## Citation
+Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-housing-supply-monitor)
+- [Method](https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html)
+- [CSV](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/data.csv)
+- [JSON](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/records.json)
+- [Schema](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor)

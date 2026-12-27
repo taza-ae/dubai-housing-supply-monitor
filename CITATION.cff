@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "Taza Housing Supply Monitor"
+abstract: "Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units. Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-housing-supply-monitor"
+url: "https://github.com/taza-ae/dubai-housing-supply-monitor"
+license: MIT
+keywords: ["Dubai", "data journalism", "Taza Research", "Dubai Land Department", "project completions", "villas", "housing supply", "Dubai real estate"]

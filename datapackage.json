@@ -1,0 +1,107 @@
+{
+  "name": "dubai-housing-supply-monitor",
+  "title": "Taza Housing Supply Monitor",
+  "description": "Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units. Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.",
+  "homepage": "https://github.com/taza-ae/dubai-housing-supply-monitor",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "Dubai-Open-Data-Licence",
+      "title": "Dubai Open Data Licence",
+      "path": "https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "string",
+            "description": "Last calendar month in the window, YYYY-MM"
+          },
+          {
+            "name": "monthly_projects",
+            "type": "integer",
+            "description": "Projects marked FINISHED with completion date in this month alone"
+          },
+          {
+            "name": "monthly_units",
+            "type": "integer",
+            "description": "Declared units plus villas in this month alone, including non-residential"
+          },
+          {
+            "name": "projects",
+            "type": "integer",
+            "description": "Finished projects over three months, including zero counts"
+          },
+          {
+            "name": "project_units",
+            "type": "integer",
+            "description": "Declared units plus villas over three months, including non-residential"
+          },
+          {
+            "name": "villas",
+            "type": "integer",
+            "description": "Villa field alone over three months, included in project_units"
+          },
+          {
+            "name": "housing_cue",
+            "type": "integer",
+            "description": "Three-month units plus villas in projects with a housing cue"
+          },
+          {
+            "name": "narrow_cue",
+            "type": "integer",
+            "description": "Three-month housing cue total excluding projects with a second use cue"
+          },
+          {
+            "name": "no_cancel",
+            "type": "integer",
+            "description": "Three-month units plus villas excluding projects with a cancellation date"
+          },
+          {
+            "name": "positive_projects",
+            "type": "integer",
+            "description": "Three-month projects declaring at least one unit or villa"
+          },
+          {
+            "name": "units_per_project",
+            "type": "number",
+            "description": "Three-month project units divided by all finished projects"
+          },
+          {
+            "name": "prior_3m_pct",
+            "type": "number",
+            "description": "Percentage change from the preceding disjoint three months"
+          },
+          {
+            "name": "year_ago_pct",
+            "type": "number",
+            "description": "Percentage change from the same three months one year earlier"
+          },
+          {
+            "name": "units_12m",
+            "type": "integer",
+            "description": "Project units in the twelve months ending this month"
+          }
+        ]
+      }
+    },
+    {
+      "name": "windows",
+      "path": "windows.csv",
+      "format": "csv"
+    }
+  ]
+}
