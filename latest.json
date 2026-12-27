@@ -241,7 +241,7 @@
   "summary": "Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units.",
   "limitations": "Declared units include non-residential space. Register completion dates do not establish handover, occupancy or net housing supply. Historical entries can change.",
   "source_url": "https://github.com/taza-ae/dubai-housing-supply-monitor",
-  "credit": "Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0",
+  "credit": "Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://doi.org/10.5281/zenodo.25676970",
   "license": "Dubai Open Data Licence",
   "terms": "https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md",
   "csv": "https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/data.csv",
@@ -249,5 +249,5 @@
   "provider": "Dubai Land Department · Projects via Dubai Data",
   "method": "Sum declared units and villas for projects marked FINISHED by completion date over three full calendar months. Move the window forward one month per reading. Description filters are sensitivity checks.",
   "summary_ar": "بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.",
-  "doi": null
+  "doi": "https://doi.org/10.5281/zenodo.25676970"
 }

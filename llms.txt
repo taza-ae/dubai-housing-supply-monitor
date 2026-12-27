@@ -13,7 +13,7 @@ Declared units include non-residential space. Register completion dates do not e
 بلغ مجموع الوحدات والفلل في المشاريع المسجّلة كمكتملة في دبي خلال الأشهر الثلاثة المنتهية في 2026-11 نحو 11,541، ويشمل العدد وحدات غير سكنية ولا يثبت تسليم المفاتيح.
 
 ## Citation
-Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0
+Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://doi.org/10.5281/zenodo.25676970
 - [Full study](https://github.com/taza-ae/dubai-housing-supply-monitor)
 - [Method](https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-housing-supply-monitor/blob/main/NOTICE.md)

@@ -2,7 +2,7 @@
 
 # Taza Housing Supply Monitor
 
-**2022-03 to 2026-11 · register loaded 2026-12-01** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676970.svg)](https://doi.org/10.5281/zenodo.25676970) &nbsp; **2022-03 to 2026-11 · register loaded 2026-12-01** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -142,7 +142,7 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 <iframe title="Taza Housing Supply Monitor" src="https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://github.com/taza-ae/dubai-housing-supply-monitor/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://doi.org/10.5281/zenodo.25676970
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
