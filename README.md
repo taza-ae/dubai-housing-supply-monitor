@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-supply-monitor&utm_content=cover"><img src="cover.jpg" alt="Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-housing-supply-monitor/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-supply-monitor&utm_content=cover"><img src="cover.jpg" alt="Dubai’s register shows 11,541 project units with completion dates from 2026-09 through 2026-11, against 16,494 one year earlier (−30.0%). The total includes declared villas and non-residential units." width="100%"></a></p>
 
 # Taza Housing Supply Monitor
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676970.svg)](https://doi.org/10.5281/zenodo.25676970) &nbsp; **2022-03 to 2026-11 · register loaded 2026-12-01** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676970.svg)](https://doi.org/10.5281/zenodo.25676970) &nbsp; **2022-03 to 2026-11 · register loaded 2026-12-01** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-housing-supply-monitor/) · [Research library](https://taza.ae/research/studies/)
 
 **[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
