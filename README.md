@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25676970.svg)](https://doi.org/10.5281/zenodo.25676970) &nbsp; **2022-03 to 2026-11 · register loaded 2026-12-01** · [Dubai indices](https://taza-ae-dubai-indices.static.hf.space/) · [Read the study on Taza](https://taza.ae/research/studies/dubai-housing-supply-monitor/) · [Research library](https://taza.ae/research/studies/)
 
-**[Open the calculator](https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Open the calculator](https://taza.ae/research/desk/dubai-housing-supply-monitor/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-housing-supply-monitor) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 ### Latest reading · 2026-11
 
@@ -139,10 +139,11 @@ Run `python3 refresh.py` in a **separate working copy** for a source check and l
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="Taza Housing Supply Monitor" src="https://taza-ae-dubai-indices.static.hf.space/dubai-housing-supply-monitor/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="Taza Housing Supply Monitor" src="https://taza.ae/research/desk/dubai-housing-supply-monitor/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-housing-supply-monitor/">Taza Research (taza.ae)</a> · Taza Housing Supply Monitor<br>Data from Dubai Land Department · Projects via Dubai Data.</p>
 ```
 
-> Taza (https://taza.ae/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://doi.org/10.5281/zenodo.25676970
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-housing-supply-monitor/), “Taza Housing Supply Monitor” v1.0.0. Data from Dubai Land Department · Projects via Dubai Data. https://doi.org/10.5281/zenodo.25676970
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
